@@ -1,0 +1,17 @@
+{
+  "colors": {
+    "primary": "#3b82f6",
+    "secondary": "#10b981",
+    "background": "#ffffff",
+    "text": "#1f2937",
+    "accent": "#f59e0b"
+  },
+  "typography": {
+    "fontSans": "Inter, sans-serif",
+    "baseSize": "16px"
+  },
+  "layout": {
+    "borderRadius": "0.5rem",
+    "buttonPadding": "0.75rem 1.5rem"
+  }
+}

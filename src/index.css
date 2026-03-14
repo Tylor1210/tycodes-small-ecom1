@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-background: var(--background);
+  --color-text: var(--text);
+  
+  --radius-custom: var(--border-radius);
+  
+  --font-sans: var(--font-family);
+}
+
+:root {
+  /* These will be overridden by the ThemeProvider */
+  --primary: #3b82f6;
+  --secondary: #10b981;
+  --accent: #f59e0b;
+  --background: #ffffff;
+  --text: #1f2937;
+  --border-radius: 0.5rem;
+  --font-family: 'Inter', sans-serif;
+}
